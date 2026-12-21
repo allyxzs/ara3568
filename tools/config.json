@@ -1,0 +1,33 @@
+{
+ "n": 3568,
+ "name": "Flash & Studio Light Print Planner",
+ "function": "plans printing studio frames: megapixels needed, paper area, long-edge pixels and aspect ratio",
+ "palette": "#fde68a",
+ "layout": "rail",
+ "port": 35680,
+ "defaults": [
+  30.0,
+  20.0,
+  300.0,
+  5.0
+ ],
+ "result": [
+  8.37,
+  0.3,
+  3543.31,
+  1.5
+ ],
+ "inputs": [
+  "Print width (cm)",
+  "Print height (cm)",
+  "Resolution (DPI)",
+  "Copies"
+ ],
+ "outputs": [
+  "Megapixels needed",
+  "Paper area, all copies (m2)",
+  "Long-edge pixels",
+  "Aspect ratio (w/h)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M66 8 L28 68 H56 L46 112 L92 48 H62Z\" fill=\"#fde68a\"/><circle cx=\"60\" cy=\"60\" r=\"52\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"5\" stroke-dasharray=\"10 8\" opacity=\".65\"/></svg>"
+}
