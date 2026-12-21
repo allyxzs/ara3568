@@ -1,0 +1,10 @@
+name: ara3568
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Flash & Studio Light Print Planner — plans printing studio frames: megapixels needed, paper area, long-edge pixels and aspect ratio (ARA 3568, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3568:
+    main: src/main.cr
